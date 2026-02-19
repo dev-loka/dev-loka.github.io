@@ -1,0 +1,27 @@
+{
+    "name": "bnb-edge-depin-node",
+    "version": "1.0.0",
+    "description": "BNB Edge DePIN Node — Decentralized GPU Compute & Storage Marketplace on opBNB",
+    "license": "MIT",
+    "scripts": {
+        "compile": "hardhat compile",
+        "test": "hardhat test",
+        "test:gas": "REPORT_GAS=true hardhat test",
+        "coverage": "hardhat coverage",
+        "deploy:test": "hardhat run scripts/deploy.ts --network opbnbTestnet",
+        "deploy:main": "hardhat run scripts/deploy.ts --network opbnbMainnet",
+        "verify:test": "hardhat run scripts/verify.ts --network opbnbTestnet",
+        "verify:main": "hardhat run scripts/verify.ts --network opbnbMainnet",
+        "node": "hardhat node",
+        "clean": "hardhat clean"
+    },
+    "devDependencies": {
+        "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+        "@openzeppelin/contracts": "^5.1.0",
+        "dotenv": "^16.4.7",
+        "hardhat": "^2.22.0",
+        "hardhat-gas-reporter": "^2.2.0",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.3.3"
+    }
+}
